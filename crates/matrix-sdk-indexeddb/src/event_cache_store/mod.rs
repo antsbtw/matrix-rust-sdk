@@ -14,6 +14,7 @@
 
 #![allow(unused)]
 
+mod error;
 mod migrations;
 mod serializer;
 mod transaction;
