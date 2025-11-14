@@ -14,13 +14,16 @@ let package = Package(
                  targets: ["MatrixRustSDK"]),
     ],
     targets: [
+        .binaryTarget(name: "MatrixSDKFFI",
+                      path: "generated/MatrixSDKFFI.xcframework"),
         .target(name: "MatrixRustSDK",
+                dependencies: ["MatrixSDKFFI"],
                 path: "generated/swift",
                 swiftSettings: [
                     .unsafeFlags(["-I", "./generated/matrix_sdk_ffi"])
                 ]),
         .testTarget(name: "MatrixRustSDKTests",
-                    dependencies: ["MatrixRustSDK"],
+                    dependencies: ["MatrixRustSDK", "MatrixSDKFFI"],
                     swiftSettings: [
                         .unsafeFlags(["-I", "./generated/matrix_sdk_ffi"])
                     ],
