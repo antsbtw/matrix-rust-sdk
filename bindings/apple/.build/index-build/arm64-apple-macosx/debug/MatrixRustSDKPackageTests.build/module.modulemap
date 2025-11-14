@@ -1,0 +1,4 @@
+module MatrixRustSDKPackageTests {
+    header "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/MatrixRustSDKPackageTests-Swift.h"
+    requires objc
+}

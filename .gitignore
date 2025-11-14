@@ -1,24 +1,21 @@
-target
-generated
-master.zip
-emsdk-*
-.idea/
-.env
-.envrc
-.build
-.swiftpm
-/Package.swift
-# code coverage report
-cobertura.xml
+# Rust build artifacts
+target/
+Cargo.lock
+**/*.rlib
+**/*.dSYM
+**/*.a
+**/*.o
+**/*.so
+**/*.dll
+**/*.exe
 
-## User settings
-xcuserdata/
-.vscode/
-
-## OS garbage
+# macOS metadata
 .DS_Store
 
-## Kotlin bindings generated files
-bindings/kotlin/.gradle/
-bindings/kotlin/buildSrc/build/
-bindings/kotlin/buildSrc/.gradle/
+# Swift & Xcode build artifacts
+*.xcarchive
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+build/
+DerivedData/

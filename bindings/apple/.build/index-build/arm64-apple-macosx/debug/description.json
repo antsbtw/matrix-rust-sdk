@@ -1,0 +1,646 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.xctest/Contents/MacOS/MatrixRustSDKPackageTests",
+      "packagePath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple",
+      "productName" : "MatrixRustSDKPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.MatrixRustSDK-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/sources",
+      "importPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_base.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_common.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_crypto.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ffi.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ui.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "MatrixRustSDK",
+      "moduleOutputPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules/MatrixRustSDK.swiftmodule",
+      "objects" : [
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/matrix_sdk.swift.o",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/matrix_sdk_base.swift.o",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/matrix_sdk_common.swift.o",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/matrix_sdk_crypto.swift.o",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/matrix_sdk_ffi.swift.o",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/matrix_sdk_ui.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-enable-batch-mode",
+        "-Onone",
+        "-enable-testing",
+        "-j14",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/MatrixRustSDK-Swift.h",
+        "-swift-version",
+        "5",
+        "-I",
+        "./generated/matrix_sdk_ffi",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g"
+      ],
+      "outputFileMapPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules/MatrixRustSDK.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk.swift",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_base.swift",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_common.swift",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_crypto.swift",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ffi.swift",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ui.swift"
+      ],
+      "tempsPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.MatrixRustSDKPackageTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/sources",
+      "importPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules/MatrixRustSDKTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "MatrixRustSDKPackageTests",
+      "moduleOutputPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules/MatrixRustSDKPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-enable-batch-mode",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j14",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/MatrixRustSDKPackageTests-Swift.h",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g"
+      ],
+      "outputFileMapPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules/MatrixRustSDKPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.MatrixRustSDKTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKTests.build/sources",
+      "importPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/Tests/MatrixRustSDKTests/ClientTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules/MatrixRustSDK.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "MatrixRustSDKTests",
+      "moduleOutputPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules/MatrixRustSDKTests.swiftmodule",
+      "objects" : [
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKTests.build/ClientTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j14",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-I",
+        "./generated/matrix_sdk_ffi",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g"
+      ],
+      "outputFileMapPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules/MatrixRustSDKTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/Tests/MatrixRustSDKTests/ClientTests.swift"
+      ],
+      "tempsPath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "MatrixRustSDK" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MatrixRustSDK",
+      "-incremental",
+      "-c",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk.swift",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_base.swift",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_common.swift",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_crypto.swift",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ffi.swift",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ui.swift",
+      "-I",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-enable-batch-mode",
+      "-Onone",
+      "-enable-testing",
+      "-j14",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/MatrixRustSDK-Swift.h",
+      "-swift-version",
+      "5",
+      "-I",
+      "./generated/matrix_sdk_ffi",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "MatrixRustSDKPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MatrixRustSDKPackageTests",
+      "-incremental",
+      "-c",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-enable-batch-mode",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j14",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/MatrixRustSDKPackageTests-Swift.h",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "MatrixRustSDKTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MatrixRustSDKTests",
+      "-incremental",
+      "-c",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/Tests/MatrixRustSDKTests/ClientTests.swift",
+      "-I",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j14",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-I",
+      "./generated/matrix_sdk_ffi",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "MatrixRustSDK" : [
+
+    ],
+    "MatrixRustSDKPackageTests" : [
+      "MatrixRustSDKTests",
+      "MatrixRustSDK"
+    ],
+    "MatrixRustSDKTests" : [
+      "MatrixRustSDK"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "enableAllTraits" : false
+  },
+  "writeCommands" : {
+    "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_base.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_common.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_crypto.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ffi.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ui.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/sources"
+    },
+    "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/sources"
+    },
+    "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/Tests/MatrixRustSDKTests/ClientTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKTests.build/sources"
+    },
+    "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

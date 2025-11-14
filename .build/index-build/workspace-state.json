@@ -1,0 +1,27 @@
+{
+  "object" : {
+    "artifacts" : [
+      {
+        "kind" : "xcframework",
+        "packageRef" : {
+          "identity" : "matrix-rust-sdk",
+          "kind" : "root",
+          "location" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk",
+          "name" : "matrix-rust-sdk"
+        },
+        "path" : "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/MatrixSDKFFI.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "MatrixSDKFFI"
+      }
+    ],
+    "dependencies" : [
+
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/master.swiftdeps"
+  },
+  "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/runner.d",
+    "object": "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDKPackageTests.build/runner.swiftdeps"
+  }
+}

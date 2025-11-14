@@ -1,0 +1,50 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "MatrixRustSDK-arm64-apple-macosx15.0-debug.module": ["<MatrixRustSDK-arm64-apple-macosx15.0-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<MatrixRustSDK-arm64-apple-macosx15.0-debug.module>"]
+  "test": ["<MatrixRustSDK-arm64-apple-macosx15.0-debug.module>"]
+default: "main"
+nodes:
+  "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/MatrixSDKFFI.xcframework/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+commands:
+  "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_base.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_common.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_crypto.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ffi.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ui.swift"]
+    outputs: ["/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/sources"]
+    description: "Write auxiliary file /Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/sources"
+
+  "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+
+  "<MatrixRustSDK-arm64-apple-macosx15.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/Modules/MatrixRustSDK.swiftmodule"]
+    outputs: ["<MatrixRustSDK-arm64-apple-macosx15.0-debug.module>"]
+
+  "C.MatrixRustSDK-arm64-apple-macosx15.0-debug.module":
+    tool: shell
+    inputs: ["/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_base.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_common.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_crypto.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ffi.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/matrix_sdk_ui.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/libmatrix_sdk_ffi.a","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/sources"]
+    outputs: ["/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/Modules/MatrixRustSDK.swiftmodule"]
+    description: "Compiling Swift Module 'MatrixRustSDK' (6 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","MatrixRustSDK","-emit-dependencies","-emit-module","-emit-module-path","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/Modules/MatrixRustSDK.swiftmodule","-output-file-map","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/output-file-map.json","-parse-as-library","-incremental","@/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/sources","-I","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx12.0","-enable-batch-mode","-Onone","-enable-testing","-j14","-DSWIFT_PACKAGE","-DDEBUG","-I","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/MatrixSDKFFI.xcframework/macos-arm64_x86_64/Headers","-Xcc","-I","-Xcc","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/MatrixSDKFFI.xcframework/macos-arm64_x86_64/Headers","-module-cache-path","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-F","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug","-emit-objc-header","-emit-objc-header-path","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/MatrixRustSDK-Swift.h","-swift-version","5","-Xfrontend","-experimental-lazy-typecheck","-Xfrontend","-experimental-skip-all-function-bodies","-Xfrontend","-experimental-allow-module-with-compiler-errors","-Xfrontend","-empty-abi-descriptor","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/MatrixSDKFFI.xcframework/","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/bindings/apple/generated/swift/","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/Package.swift","/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+
