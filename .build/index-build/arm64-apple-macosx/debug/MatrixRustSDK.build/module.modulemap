@@ -1,4 +1,0 @@
-module MatrixRustSDK {
-    header "/Users/wenwu/Documents/VPN-Server/OSymbl-X/matrix-rust-sdk/.build/index-build/arm64-apple-macosx/debug/MatrixRustSDK.build/MatrixRustSDK-Swift.h"
-    requires objc
-}

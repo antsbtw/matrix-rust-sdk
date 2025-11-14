@@ -19,3 +19,4 @@ Cargo.lock
 *.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
 build/
 DerivedData/
+.build/
